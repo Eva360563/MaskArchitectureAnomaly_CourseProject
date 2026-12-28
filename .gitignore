@@ -1,0 +1,21 @@
+# Local Python and notebook files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+
+# Local datasets, additional checkpoints and evaluation output
+/Validation_Dataset/
+/anomaly_datasets/
+/saved_logits/
+*.zip
+*.ckpt
+*.bin
+*.pt
+*.pth
+!/trained_models/erfnet_pretrained.pth
+/scores.png
+/eval/save_color/
+/eval/save_results/
