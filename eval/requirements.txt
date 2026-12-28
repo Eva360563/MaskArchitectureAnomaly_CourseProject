@@ -1,0 +1,9 @@
+# ERFNet anomaly evaluation (Python 3.12)
+torch==2.7.0
+torchvision==0.22.0
+numpy==1.26.4
+Pillow>=10
+matplotlib>=3.10,<4
+scikit-learn==1.6.1
+ood-metrics==0.3.0
+setuptools<81  # ood-metrics imports pkg_resources
